@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.2 on win32)" generated="2026-06-06T11:36:46.392556" rpa="false" schemaversion="5">
+<suite id="s1" name="TestLoginPage" source="C:\Users\leema\PycharmProjects\SauceDemo_Robot\TestCases\TestLoginPage.robot">
+<test id="s1-t1" name="TestCase-1" line="9">
+<kw name="Start automation" owner="HomePage">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-06T11:36:46.895177" level="INFO">Opening browser 'chrome' to base url 'https://www.saucedemo.com/'.</msg>
+<arg>${BASE_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-06T11:36:46.894772" elapsed="3.119711"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-06T11:36:50.014888" elapsed="0.032862"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>15s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-06-06T11:36:50.048065" elapsed="0.002226"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-06-06T11:36:50.196138" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="../ScreenShots/HomePage.png"&gt;&lt;img src="../ScreenShots/HomePage.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>../ScreenShots/HomePage.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-06-06T11:36:50.050654" elapsed="0.146923"/>
+</kw>
+<tag>start</tag>
+<doc>Start the robot automation</doc>
+<status status="PASS" start="2026-06-06T11:36:46.892187" elapsed="3.306033"/>
+</kw>
+<status status="PASS" start="2026-06-06T11:36:46.891414" elapsed="3.307316"/>
+</test>
+<test id="s1-t2" name="TestCase-2" line="12">
+<kw name="Login to the application" owner="HomePage">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-06T11:36:50.202124" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>id=user-name</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-06T11:36:50.201290" elapsed="0.143770"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-06T11:36:50.346009" level="INFO">Typing text 'secret_sauce' into text field 'id=password'.</msg>
+<arg>id=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-06T11:36:50.345373" elapsed="0.090077"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-06T11:36:50.436067" level="INFO">Clicking button 'id=login-button'.</msg>
+<arg>id=login-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-06T11:36:50.435774" elapsed="0.130104"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-06-06T11:36:50.778473" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="../ScreenShots/LoginPage.png"&gt;&lt;img src="../ScreenShots/LoginPage.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>../ScreenShots/LoginPage.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-06-06T11:36:50.566302" elapsed="0.212412"/>
+</kw>
+<tag>login</tag>
+<doc>Navigating to login page</doc>
+<status status="PASS" start="2026-06-06T11:36:50.200700" elapsed="0.578197"/>
+</kw>
+<status status="PASS" start="2026-06-06T11:36:50.199677" elapsed="0.579419"/>
+</test>
+<test id="s1-t3" name="TestCase-3" line="15">
+<kw name="Shutdown automation" owner="HomePage">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-06-06T11:36:50.780884" elapsed="2.174675"/>
+</kw>
+<tag>close</tag>
+<doc>Close Browser</doc>
+<status status="PASS" start="2026-06-06T11:36:50.780219" elapsed="2.175648"/>
+</kw>
+<status status="PASS" start="2026-06-06T11:36:50.779551" elapsed="2.176527"/>
+</test>
+<doc>Testing the login page</doc>
+<status status="PASS" start="2026-06-06T11:36:46.407039" elapsed="6.550055"/>
+</suite>
+<statistics>
+<total>
+<stat pass="3" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TestLoginPage" id="s1" pass="3" fail="0" skip="0">TestLoginPage</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
